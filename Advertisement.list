@@ -34,6 +34,7 @@ DOMAIN-SUFFIX,szbdyd.com
 DOMAIN-SUFFIX,mountaintoys.cn
 
 # > HTTPDNS
+DOMAIN,dns.google
 DOMAIN,yyapp-httpdns.gslb.yy.com
 DOMAIN,union-httpdns.gslb.yy.com
 DOMAIN,yuyin-httpdns.gslb.yy.com
