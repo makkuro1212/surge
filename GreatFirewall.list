@@ -48,12 +48,6 @@ DOMAIN-SUFFIX,facebook.com
 DOMAIN-SUFFIX,facebook.net
 DOMAIN-SUFFIX,threads.com
 
-# > Finance / Brokerage
-DOMAIN-SUFFIX,interactivebrokers.com
-DOMAIN-SUFFIX,go-mpulse.net
-DOMAIN-SUFFIX,longbridge.com
-DOMAIN-SUFFIX,longbridge.global
-
 # > GitHub / GitLab / CI
 DOMAIN-SUFFIX,github.io
 DOMAIN-SUFFIX,github.com
