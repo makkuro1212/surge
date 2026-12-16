@@ -35,15 +35,14 @@ DOMAIN-SUFFIX,mountaintoys.cn
 
 # > HTTPDNS
 DOMAIN,dns.google
-DOMAIN,yyapp-httpdns.gslb.yy.com
-DOMAIN,union-httpdns.gslb.yy.com
-DOMAIN,yuyin-httpdns.gslb.yy.com
-DOMAIN,httpdns-v6.gslb.yy.com
+DOMAIN,httpdns.bilivideo.com
 DOMAIN,dns2.q2cdn.com
 DOMAIN,dns.weixin.qq.com
 DOMAIN,dns.weixin.qq.com.cn
 DOMAIN,aedns.weixin.qq.com
 DOMAIN,httpdns.kg.qq.com
+DOMAIN,twns.p2ptun.qq.com
+DOMAIN,tp2p.kg.qq.com
 DOMAIN,httpdns.browser.miui.com
 DOMAIN,resolver.msg.xiaomi.net
 DOMAIN,doh.ptqy.gitv.tv
@@ -53,17 +52,7 @@ DOMAIN,httpdns-sc.aliyuncs.com
 DOMAIN,amdc.alipay.com
 DOMAIN,ucdc.upaas.quark.cn
 DOMAIN,httpdns.danuoyi.tbcache.com
-DOMAIN,xpis-xcdn.youku.com
-DOMAIN,pre-xpis-xcdn.youku.com
-DOMAIN,xpis-tel-xcdn.youku.com
-DOMAIN,xpis-mob-xcdn.youku.com
 DOMAIN,httpdns.cctv.com
-DOMAIN,httpdns-browser.platform.dbankcloud.cn
-DOMAIN,httpdns.huaweicloud.com
-DOMAIN,httpdns.c.cdnhwc2.com
-DOMAIN,httpdns.platform.dbankcloud.cn
-DOMAIN,httpdns.platform.dbankcloud.com
-DOMAIN,httpdns1.cc.cdnhwc5.com
 DOMAIN,httpdns.baidu.com
 DOMAIN,httpsdns.baidu.com
 DOMAIN,httpdns.bcelive.com
@@ -75,13 +64,11 @@ DOMAIN,httpdns.n.shifen.com
 DOMAIN,httpdns.ocloud.heytapmobi.com
 DOMAIN,httpdns.push.heytapmobi.com
 DOMAIN,dns.jd.com
-DOMAIN,dotserver.douyucdn.cn
 DOMAIN,hdns.ksyun.com
 DOMAIN,httpdns.push.oppomobile.com
 DOMAIN,httpdns.ocloud.oppomobile.com
 DOMAIN,cdndns.kwd.inkuai.com
 DOMAIN,hdns.k-dyn.com
-DOMAIN,kuaishou.httpdns.pro
 DOMAIN,httpdns.kwd.inkuai.com
 DOMAIN,apidns.kwd.inkuai.com
 DOMAIN,apidns-js.kwd.inkuai.com
@@ -99,6 +86,3 @@ DOMAIN,httpdns.calorietech.com
 DOMAIN,dns.weibo.cn
 DOMAIN,hd.xiaojukeji.com
 DOMAIN,serveraddr.service.kugou.com
-DOMAIN,twns.p2ptun.qq.com
-DOMAIN,tp2p.kg.qq.com
-DOMAIN,httpdns.immomo.com
